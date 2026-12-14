@@ -14,7 +14,8 @@ The current version is designed as a calm, scholarly one-page profile with:
 
 - a concise public-facing introduction
 - computational materials physics and scientific software
-- current enterprise AI and quantum-technology coordination work
+- current role as Quantum Applications Engineer at Classiq in Seoul, working with the APAC branch
+- prior AI governance and quantum technology coordination at LG Display
 - career trajectory
 - selected publications and open-source research tools
 - a downloadable CV PDF
@@ -36,6 +37,7 @@ The site is intentionally more compact than the full CV.
 
 It emphasizes:
 
+- quantum computing applications
 - computational materials physics
 - scientific software
 - materials discovery
