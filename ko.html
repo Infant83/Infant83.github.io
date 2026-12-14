@@ -6,12 +6,12 @@
   <title>김현중 | Classiq Quantum Applications Engineer</title>
   <meta
     name="description"
-    content="Classiq에서 Quantum Applications Engineer로 일하는 김현중의 프로필. 서울 근무, 아시아태평양(APAC) 지사 협업, 계산재료물리 연구, OLED 소재 개발과 AI 거버넌스 경력."
+    content="Classiq Quantum Applications Engineer 김현중. 서울에서 아시아태평양(APAC) 팀과 협업하며 양자 알고리즘 구현과 기업·학계의 양자 응용 개발을 지원합니다."
   >
   <meta property="og:title" content="김현중">
   <meta
     property="og:description"
-    content="Classiq의 Quantum Applications Engineer로 서울에서 아시아태평양(APAC) 지사와 협업하고 있습니다."
+    content="서울에서 Classiq의 아시아태평양(APAC) 팀과 함께 양자컴퓨팅 응용 개발을 지원합니다."
   >
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://infant83.io/ko.html">
@@ -273,7 +273,9 @@
     .supporting,
     .hero-card h2,
     .hero-card p,
-    #work .section-heading h2,
+    .work-grid .card,
+    .asset-grid .card,
+    .section-heading h2,
     .timeline-item p {
       word-break: keep-all;
     }
@@ -560,39 +562,14 @@
       font-size: 0.82rem;
     }
 
-    .asset-panel {
-      margin-top: 1.6rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--line);
-    }
-
-    .asset-heading {
-      display: grid;
-      gap: 0.35rem;
-      margin-bottom: 1rem;
-    }
-
-    .asset-heading h3 {
-      margin: 0;
-      font-size: 1.65rem;
-      line-height: 1.15;
-    }
-
-    .asset-heading p {
-      margin: 0;
-      max-width: 50rem;
-      color: var(--muted);
-    }
-
     .asset-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1rem;
     }
 
     .asset-card {
       display: flex;
-      min-height: 16rem;
       flex-direction: column;
     }
 
@@ -840,7 +817,7 @@
       </a>
 
       <nav class="nav-links" aria-label="주요 메뉴">
-        <a href="#work">주요 업무</a>
+        <a href="#work">현재 업무</a>
         <a href="#trajectory">주요 이력</a>
         <a href="#scholarship">연구</a>
         <a href="https://infant83.io/AI_Tech_Review/" target="_blank" rel="noreferrer">Review Hub</a>
@@ -863,14 +840,14 @@
         <p class="credential-line">Ph.D. 응집물리이론</p>
         <p class="role-line">Quantum Applications Engineer · Classiq</p>
         <p class="lede">
-          서울에서 아시아태평양(APAC) 지사와 협업하고 있습니다.
+          서울에서 Classiq의 아시아태평양(APAC) 팀과 협업하고 있습니다.
         </p>
         <p class="supporting">
-          LG Display에서는 OLED 소재를 연구한 뒤 AI 거버넌스, 사내 GitLab 운영과 AI 교육을 담당했습니다. LG그룹 양자기술 워킹그룹에서는 LG Display 측 간사로 활동했습니다.
+          Classiq 플랫폼에서 양자 알고리즘을 구현하고, 기업과 대학 연구진이 양자컴퓨팅을 연구에 활용할 수 있도록 지원합니다.
         </p>
 
         <div class="button-row">
-          <a class="button button-ghost" href="#work">주요 업무 보기</a>
+          <a class="button button-ghost" href="#work">현재 업무 보기</a>
           <a class="button button-ghost" href="https://infant83.io/AI_Tech_Review/" target="_blank" rel="noreferrer">Agentic Tech Review Letters</a>
         </div>
 
@@ -885,10 +862,10 @@
       </div>
 
       <aside class="hero-card" aria-label="프로필 요약">
-        <p class="kicker">프로필</p>
-        <h2>계산재료물리와 양자컴퓨팅 응용</h2>
+        <p class="kicker">연구 배경</p>
+        <h2>계산재료물리</h2>
         <p>
-          전자구조 이론과 양자화학 계산으로 저차원 물질과 OLED 소재를 연구했습니다. Tight-binding 모델을 만들고 전자 밴드 구조를 분석하는 오픈소스 도구를 개발했습니다.
+          전자구조 계산과 양자화학을 바탕으로 재료의 구조가 물성에 미치는 영향을 연구했습니다. 소재 설계에 머신러닝을 적용하고 전자구조 분석용 오픈소스 도구를 개발했습니다.
         </p>
 
         <div class="stat-grid" aria-label="주요 지표">
@@ -918,95 +895,23 @@
     <section class="page-shell section" id="work">
       <div class="section-shell">
         <div class="section-heading">
-          <p class="kicker">주요 업무</p>
-          <h2>LG Display에서의 AI 거버넌스와 양자기술 검토</h2>
-          <p>
-            AI Governance Team에서 파트리더로 일하며 AI 과제와 신기술을 검토하고 사내 AI·AX 교육을 지원했습니다.
-          </p>
+          <p class="kicker">현재 업무</p>
+          <h2>Classiq의 양자 응용 개발</h2>
         </div>
 
         <div class="work-grid">
           <article class="card">
-            <p class="card-eyebrow">거버넌스 / 양자 WG</p>
-            <h3>AI 과제 검토와 양자기술 WG 간사 활동</h3>
-            <p>
-              AI 과제의 범위와 예상 산출물, 위험 요소, 후속 조치를 검토했습니다. LG그룹 양자기술 워킹그룹에서는 LG Display 측 간사로서 양자컴퓨팅 기술을 검토하고 적용할 문제를 정의해 과제 기획을 지원했습니다.
-            </p>
+            <h3>양자 알고리즘 구현</h3>
+            <p>계산 문제에 맞는 양자 알고리즘을 Classiq 플랫폼에서 구현합니다.</p>
           </article>
-
           <article class="card">
-            <p class="card-eyebrow">GitLab 운영</p>
-            <h3>사내 GitLab 플랫폼 운영과 MLOps 지원</h3>
-            <p>
-              사내 GitLab 플랫폼을 운영하고 저장소 구성, 협업 방식, 산출물 추적과 GitLab 기반 MLOps 운영을 지원했습니다.
-            </p>
+            <h3>기업·학계 기술지원</h3>
+            <p>기업과 대학의 연구진이 양자 응용 프로그램을 설계하고 구현 과정에서 겪는 문제를 해결하도록 돕습니다.</p>
           </article>
-
           <article class="card">
-            <p class="card-eyebrow">교육</p>
-            <h3>사내 AI 교육 강의와 도입 지원</h3>
-            <p>
-              AI·머신러닝 기초, 업무 자동화, LLM 애플리케이션 개발, AX 실행과 Git/GitLab 협업을 주제로 강의했습니다.
-            </p>
+            <h3>기술 시연과 워크숍</h3>
+            <p>양자 알고리즘의 동작을 보여 주는 예제를 만들고 워크숍과 기술 미팅에서 시연합니다.</p>
           </article>
-        </div>
-
-        <div class="asset-panel" aria-labelledby="enablement-assets-title">
-          <div class="asset-heading">
-            <p class="kicker">AI Enablement Assets</p>
-            <h3 id="enablement-assets-title">AI 교육, 참여, 리뷰활동 산출물</h3>
-            <p>
-              공개 가능한 범위에서 과학 소프트웨어, 교육 사이트, GenAI 작업 도구, serverless hosting 사례, AI 기술 리뷰 노트를 모았습니다.
-            </p>
-          </div>
-
-          <div class="asset-grid">
-            <article class="card asset-card">
-              <p class="card-eyebrow">AI 교육</p>
-              <h3>AI 교육 자료와 강의 사이트</h3>
-              <p>
-                AI 기초, 머신러닝, AI/ML 수학, LLM App 개발, AX 실행, Git/GitLab 협업을 웹 기반 교육 자료와 강의로 제공해 왔습니다.
-              </p>
-              <div class="tag-row card-links">
-                <a class="tag" href="https://infant83.io/Lets_AX_EXE/#ch00-clip01" target="_blank" rel="noreferrer">AX Camp</a>
-                <a class="tag" href="https://infant83.io/GitLab-Onboarding-Lectures/index.html#top" target="_blank" rel="noreferrer">GitLab Lectures</a>
-                <a class="tag" href="https://infant83.io/ML_math/" target="_blank" rel="noreferrer">ML 수학</a>
-              </div>
-            </article>
-
-            <article class="card asset-card">
-              <p class="card-eyebrow">행사 시스템</p>
-              <h3>사내 해커톤 관객 참여 플랫폼</h3>
-              <p>
-                실시간 투표, 메시지 보드, 퀴즈, 러키드로를 위한 Cloudflare Workers / Durable Objects로 배포·운영한 React/Vite 기반 행사 운영 플랫폼
-              </p>
-              <div class="tag-row card-links">
-                <a class="tag" href="https://github.com/Infant83/vibe-arena" target="_blank" rel="noreferrer">GitHub</a>
-              </div>
-            </article>
-
-            <article class="card asset-card">
-              <p class="card-eyebrow">워크플로 프로토타입</p>
-              <h3>AI 보조 영상 제작 워크플로</h3>
-              <p>
-                Remotion scene, Runway API wrapper, 생성 로그, 검수 단계, 예산 기록, 도구 간 handoff를 정리한 로컬 프로토타입입니다.
-              </p>
-              <div class="tag-row card-links">
-                <a class="tag" href="https://github.com/Infant83/agentic_vid" target="_blank" rel="noreferrer">GitHub</a>
-              </div>
-            </article>
-
-            <article class="card asset-card">
-              <p class="card-eyebrow">AI 신기술 리뷰</p>
-              <h3>Agentic Tech Review Letters</h3>
-              <p>
-                AI 기술 원문, 프런티어 모델, 에이전트 시스템, 재료 AI 등의 주제를 AI 보조 글쓰기 방식으로 검토하고, 읽기 쉬운 기술 리뷰로 작성해 공유하고 있습니다.
-              </p>
-              <div class="tag-row card-links">
-                <a class="tag" href="https://infant83.io/AI_Tech_Review/" target="_blank" rel="noreferrer">Review Hub</a>
-              </div>
-            </article>
-          </div>
         </div>
       </div>
     </section>
@@ -1032,7 +937,7 @@
             <div>
               <h3>AI Governance Team, LG Display</h3>
               <p>
-                책임연구원·파트리더로서 AI 과제와 신기술을 검토하고, 사내 AI 교육과 GitLab 기반 MLOps 운영을 지원했습니다. LG그룹 양자기술 워킹그룹에서는 LG Display 측 간사로 활동했습니다.
+                책임연구원·파트리더로서 AI 과제를 검토하고 사내 AI 교육과 GitLab 기반 MLOps 운영을 담당했습니다. LG그룹 양자기술 워킹그룹에서는 LG Display 측 간사로 양자컴퓨팅 기술을 검토하고 과제 기획을 지원했습니다.
               </p>
             </div>
           </article>
@@ -1083,13 +988,70 @@
       </div>
     </section>
 
+    <section class="page-shell section" id="projects" aria-labelledby="projects-title">
+      <div class="section-shell">
+        <div class="section-heading">
+          <p class="kicker">공개 프로젝트</p>
+          <h2 id="projects-title">교육 자료, 개발 도구와 기술 리뷰</h2>
+        </div>
+
+        <div class="asset-grid">
+          <article class="card asset-card">
+            <p class="card-eyebrow">AI 교육</p>
+            <h3>AI 교육 자료와 강의 사이트</h3>
+            <p>
+              AI 기초, 머신러닝, AI/ML 수학, LLM App 개발, AX 실행, Git/GitLab 협업을 웹 기반 교육 자료와 강의로 제공해 왔습니다.
+            </p>
+            <div class="tag-row card-links">
+              <a class="tag" href="https://infant83.io/Lets_AX_EXE/#ch00-clip01" target="_blank" rel="noreferrer">AX Camp</a>
+              <a class="tag" href="https://infant83.io/GitLab-Onboarding-Lectures/index.html#top" target="_blank" rel="noreferrer">GitLab Lectures</a>
+              <a class="tag" href="https://infant83.io/ML_math/" target="_blank" rel="noreferrer">ML 수학</a>
+            </div>
+          </article>
+
+          <article class="card asset-card">
+            <p class="card-eyebrow">행사 시스템</p>
+            <h3>사내 해커톤 관객 참여 플랫폼</h3>
+            <p>
+              실시간 투표, 메시지 보드, 퀴즈, 러키드로를 위한 Cloudflare Workers / Durable Objects로 배포·운영한 React/Vite 기반 행사 운영 플랫폼
+            </p>
+            <div class="tag-row card-links">
+              <a class="tag" href="https://github.com/Infant83/vibe-arena" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card asset-card">
+            <p class="card-eyebrow">워크플로 프로토타입</p>
+            <h3>AI 보조 영상 제작 워크플로</h3>
+            <p>
+              Remotion scene, Runway API wrapper, 생성 로그, 검수 단계, 예산 기록, 도구 간 handoff를 정리한 로컬 프로토타입입니다.
+            </p>
+            <div class="tag-row card-links">
+              <a class="tag" href="https://github.com/Infant83/agentic_vid" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card asset-card">
+            <p class="card-eyebrow">AI 신기술 리뷰</p>
+            <h3>Agentic Tech Review Letters</h3>
+            <p>
+              AI 기술 원문, 프런티어 모델, 에이전트 시스템, 재료 AI 등의 주제를 AI 보조 글쓰기 방식으로 검토하고, 읽기 쉬운 기술 리뷰로 작성해 공유하고 있습니다.
+            </p>
+            <div class="tag-row card-links">
+              <a class="tag" href="https://infant83.io/AI_Tech_Review/" target="_blank" rel="noreferrer">Review Hub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="page-shell section" id="scholarship">
       <div class="section-shell">
         <div class="section-heading">
           <p class="kicker">연구</p>
           <h2>주요 논문, 연구 도구, 연구 주제</h2>
           <p>
-            제일원리 전자구조 이론을 기반으로 다양한 저차원계와 위상물질의 전자구조, 상전이, 스핀-궤도 결합, 양자자성, chiral charge-density-wave 특성을 연구해 왔습니다. 박사후 연구 과정에서는 광역 최적화 프로그램을 개발하여 transferable tight-binding 모델 구축과 위상물질의 전자구조 및 상전이 특성 연구로 확장했습니다. LG Display에서는 OLED 관련 분자·재료의 양자화학/DFT 해석, 시뮬레이션 기반 스크리닝, AI/ML 기반 소재 역설계 전략을 다뤘습니다. 앞으로는 재료 물성 계산과 분자 설계를 위한 hybrid quantum-classical 문제정의와 최적화 가능성 검토를 이어가고자 합니다.
+            제일원리 전자구조 이론을 기반으로 다양한 저차원계와 위상물질의 전자구조, 상전이, 스핀-궤도 결합, 양자자성, chiral charge-density-wave 특성을 연구해 왔습니다. 박사후 연구 과정에서는 광역 최적화 프로그램을 개발하여 transferable tight-binding 모델 구축과 위상물질의 전자구조 및 상전이 특성 연구로 확장했습니다. OLED 소재 연구에서는 분자·재료의 양자화학/DFT 해석, 시뮬레이션 기반 스크리닝, AI/ML 기반 소재 역설계 전략을 다뤘습니다. 앞으로는 재료 물성 계산과 분자 설계를 위한 hybrid quantum-classical 문제정의와 최적화 가능성 검토를 이어가고자 합니다.
           </p>
         </div>
 
@@ -1216,7 +1178,7 @@
           <p class="kicker">연락</p>
           <h2>연락처와 외부 프로필</h2>
           <p>
-            전체 학술 이력과 프로젝트 기록은 CV 및 외부 프로필에서 확인할 수 있습니다. AI 과제 검토와 도입 지원, GitLab 기반 업무 방식, 재료 모델링, 양자컴퓨팅 활용 가능성 검토와 관련한 경험을 설명할 수 있습니다.
+            전체 경력과 연구 실적은 국문·영문 CV와 외부 프로필에서 확인할 수 있습니다.
           </p>
         </div>
 
